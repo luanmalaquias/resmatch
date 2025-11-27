@@ -1,0 +1,49 @@
+.action-buttons-lg {
+    height: 70px;
+    width: 70px;
+    font-size: 30px;
+    background-color: rgba(0, 0, 0, 0.544);
+    padding: 0;
+    border: 3px solid;
+    border-radius: 50% !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.action-buttons-sm {
+    height: 40px;
+    width: 40px;
+    background-color: rgba(0, 0, 0, 0.544);
+    padding: 0;
+    border: 3px solid;
+    border-radius: 50% !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.green{
+    color: #54f8c9;
+    border-color: #54f8c9;
+}
+
+.purple{
+    color: #a855da;
+    border-color: #a855da;
+}
+
+.blue{
+    color: #3bb5fc;
+    border-color: #3bb5fc;
+}
+
+.red{
+    color: #f64159;
+    border-color: #f64159;
+}
+
+.yellow{
+    color: #e4ca5e;
+    border-color: #e4ca5e;
+}
